@@ -112,6 +112,235 @@ table.an tbody tr:nth-child(even){background:#f4f8fb}
     background: var(--panel-alt);
     color: var(--accent);
   }
+/* ===== TP : vérification de T0 ===== */
+#v-tp{--bg-color: #f4f6f9;
+            --panel-bg: #ffffff;
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --secondary: #475569;
+            --accent: #dc2626;
+            --success: #16a34a;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --border: #cbd5e1;;padding-top:4px}
+#v-tp .tpcard{box-shadow:0 3px 6px rgba(0,0,0,.06)}
+#v-tp .tp-wrap{max-width:1150px;margin:0 auto}
+#v-tp *{box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family:inherit;}
+#v-tp .tp-head{text-align: center;
+            margin-bottom: 18px;
+            max-width: 1150px;
+            width: 100%;}
+#v-tp header h1{font-size: 1.55rem;
+            color: var(--text-dark);
+            margin-bottom: 4px;}
+#v-tp header p{color: var(--text-muted);
+            font-size: 0.95rem;}
+#v-tp .container{max-width: 1150px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;}
+#v-tp .tpcard{background: var(--panel-bg);
+            border-radius: 12px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.06);
+            padding: 20px;
+            border: 1px solid #e2e8f0;}
+#v-tp .tpcard h2{font-size: 1.15rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #eff6ff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;}
+#v-tp .instruction-banner{background: #eff6ff;
+            border-left: 4px solid var(--primary);
+            padding: 10px 14px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            color: #1e40af;
+            margin-bottom: 14px;}
+#v-tp .sim-header{display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 14px;}
+#v-tp .chrono-box{display: flex;
+            align-items: center;
+            gap: 18px;
+            background: #0f172a;
+            color: #38bdf8;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', Courier, monospace;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);}
+#v-tp .chrono-time{font-size: 1.85rem;
+            font-weight: bold;
+            letter-spacing: 1px;}
+#v-tp .chrono-label{font-size: 0.72rem;
+            color: #94a3b8;
+            text-transform: uppercase;
+            display: block;}
+#v-tp .osc-counter{border-left: 1px solid #334155;
+            padding-left: 16px;
+            color: #fbbf24;}
+#v-tp .readout-group{display: flex;
+            gap: 12px;
+            flex-wrap: wrap;}
+#v-tp .readout{background: #f8fafc;
+            border: 1px solid var(--border);
+            padding: 8px 14px;
+            border-radius: 8px;
+            min-width: 125px;}
+#v-tp .readout span{display: block;
+            font-size: 0.74rem;
+            color: var(--text-muted);
+            text-transform: uppercase;}
+#v-tp .readout strong{font-size: 1.1rem;
+            color: var(--text-dark);}
+#v-tp canvas{width: 100%;
+            display: block;
+            border-radius: 8px;
+            background: #ffffff;
+            border: 1px solid var(--border);}
+#v-tp #simCanvas{cursor: grab;
+            height: 270px;}
+#v-tp #simCanvas:active{cursor: grabbing;}
+#v-tp .controls-grid{display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 18px;
+            align-items: center;
+            margin-top: 15px;}
+#v-tp .control-item{display: flex;
+            flex-direction: column;
+            gap: 6px;}
+#v-tp .control-item label{font-size: 0.92rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;}
+#v-tp input[type="range"]{width: 100%;
+            accent-color: var(--primary);
+            cursor: pointer;}
+#v-tp .btn-group{display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: flex-end;}
+#v-tp button{padding: 9px 15px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.88rem;
+            cursor: pointer;
+            transition: all 0.15s ease;}
+#v-tp .btn-primary{background: var(--primary);
+            color: white;}
+#v-tp .btn-primary:hover{background: var(--primary-hover);}
+#v-tp .btn-secondary{background: #e2e8f0;
+            color: var(--text-dark);}
+#v-tp .btn-secondary:hover{background: #cbd5e1;}
+#v-tp .btn-danger{background: #fee2e2;
+            color: #b91c1c;}
+#v-tp .btn-danger:hover{background: #fecaca;}
+#v-tp .btn-sm{padding: 5px 10px;
+            font-size: 0.8rem;}
+#v-tp .tables-grid{display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+            gap: 18px;}
+#v-tp .table-box{background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;}
+#v-tp .table-box h3{font-size: 1rem;
+            color: var(--text-dark);}
+#v-tp .table-fixed-params{font-size: 0.84rem;
+            color: #1e40af;
+            background: #dbeafe;
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-weight: 600;}
+#v-tp table{width: 100%;
+            border-collapse: collapse;
+            background: white;
+            font-size: 0.88rem;}
+#v-tp th, #v-tp td{border: 1px solid var(--border);
+            padding: 7px 6px;
+            text-align: center;}
+#v-tp th{background: #e2e8f0;
+            font-weight: 700;
+            color: var(--text-dark);}
+#v-tp td.param-col{font-weight: 700;
+            background: #f1f5f9;}
+#v-tp td input[type="number"]{width: 68px;
+            padding: 4px 5px;
+            border: 1px solid #94a3b8;
+            border-radius: 4px;
+            text-align: center;
+            font-size: 0.88rem;
+            font-weight: 600;}
+#v-tp td input[type="number"]:focus{outline: none;
+            border-color: var(--primary);
+            background: #eff6ff;}
+#v-tp .calc-cell{font-weight: 600;
+            color: var(--primary);}
+#v-tp .conclusion-input{width: 100%;
+            padding: 7px 10px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 0.85rem;}
+#v-tp .exploitation-grid{display: grid;
+            grid-template-columns: 1.45fr 1fr;
+            gap: 20px;
+            align-items: start;}
+@media (max-width: 880px){#v-tp .exploitation-grid{grid-template-columns: 1fr;}
+}
+#v-tp #graphT02Canvas{height: 340px;}
+#v-tp .analysis-panel{background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            font-size: 0.9rem;}
+#v-tp .analysis-step{background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 10px 12px;}
+#v-tp .analysis-step strong{color: var(--primary);
+            display: block;
+            margin-bottom: 4px;}
+#v-tp .inline-input{width: 85px;
+            padding: 4px 6px;
+            border: 1px solid #94a3b8;
+            border-radius: 4px;
+            text-align: center;
+            font-weight: 600;}
+#v-tp .result-badge{display: inline-block;
+            margin-top: 6px;
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.85rem;}
+#v-tp .badge-info{background: #eff6ff;
+            color: #1e40af;
+            border: 1px solid #bfdbfe;}
+#v-tp .badge-ok{background: #dcfce7;
+            color: #166534;
+            border: 1px solid #86efac;}
+#v-tp .footer-credits{text-align: center;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-top: 8px;}
+#v-tp .tp-head{margin-bottom:18px}
+#v-tp .tp-head h2{font-size:1.5rem;color:var(--text-dark)}
+#v-tp .chrono-time,#v-tp .chrono-box{font-family:'Courier New',Courier,monospace}
 </style>
 </head>
 <body>
@@ -122,6 +351,7 @@ table.an tbody tr:nth-child(even){background:#f4f8fb}
     <button data-view="home">Accueil</button>
     <button data-view="free">OM libres</button>
     <button data-view="forced">OM forcées</button>
+    <button data-view="tp">TP : T₀</button>
   </nav>
 </header>
 
@@ -134,11 +364,13 @@ table.an tbody tr:nth-child(even){background:#f4f8fb}
     <p>Un simulateur pour étudier :</p>
     <ul>
       <li>les oscillations libres d’un pendule élastique horizontal ;</li>
-      <li>les oscillations forcées d’un pendule élastique horizontal en régime sinusoïdal.</li>
+      <li>les oscillations forcées d’un pendule élastique horizontal en régime sinusoïdal ;</li>
+      <li>la vérification expérimentale de l’expression de la période propre T₀ (TP).</li>
     </ul>
     <div class="cards">
       <button class="card" data-go="free"><strong>Oscillations libres</strong><span>Écartez le solide, relâchez-le : x(t), v(t) et bilan d’énergie.</span></button>
       <button class="card" data-go="forced"><strong>Oscillations forcées</strong><span>Faites varier la fréquence de l’excitateur : résonance, phases, construction de Fresnel.</span></button>
+      <button class="card" data-go="tp"><strong>TP : période propre T₀</strong><span>Chronométrez 10 oscillations, étudiez l’influence de X<sub>m</sub>, k et m, puis exploitez T₀² = f(m).</span></button>
     </div>
     <div><button class="btn thBtn" data-th="free" aria-expanded="false">Aperçu théorique</button></div>
     <p class="credit">Reproduction en HTML/JS de l’animation Flash conçue et développée par Mohamed Chérif, professeur de sciences physiques au lycée Taïeb Mehiri de Menzel Témime (Tunisie), septembre 2013.</p>
@@ -344,6 +576,262 @@ table.an tbody tr:nth-child(even){background:#f4f8fb}
       </div>
     </aside>
   </div>
+</section>
+<!-- ============ TP : VÉRIFICATION DE T0 ============ -->
+<section id="v-tp" class="view" hidden>
+<div class="tp-head"><h2>TP : Vérification expérimentale de l’expression de la période propre T₀</h2><p class="hint">Pendule élastique horizontal sans amortissement sur banc à coussin d’air</p></div>
+
+<div class="tp-wrap">
+    <!-- 1. Dispositif expérimental interactif -->
+    <div class="tpcard">
+        <h2>
+            <span>1. Dispositif expérimental & Chronométrage</span>
+            <span style="font-size: 0.82rem; font-weight: normal; color: var(--text-muted);">Cliquer-glisser le mobile puis relâcher</span>
+        </h2>
+
+        <div class="instruction-banner">
+            <strong>Protocole de mesure :</strong> Réglez <strong>m</strong> et <strong>k</strong>, puis cliquez et faites glisser le mobile jusqu'à l'amplitude <strong>X<sub>m</sub></strong> souhaitée sur la règle. Relâchez pour déclencher le chronomètre, mesurez la durée <strong>Δt = 10·T₀</strong> de 10 oscillations complètes (cliquez sur <em>Pause</em> à la 10<sup>e</sup> oscillation), puis reportez <strong>Δt</strong> dans les tableaux ci-dessous.
+        </div>
+
+        <div class="sim-header">
+            <div class="chrono-box">
+                <div>
+                    <span class="chrono-label">Chronomètre (t)</span>
+                    <div class="chrono-time" id="chronoDisplay">0.00 s</div>
+                </div>
+                <div class="osc-counter">
+                    <span class="chrono-label">Oscillations</span>
+                    <div class="chrono-time" id="oscCountDisplay">0</div>
+                </div>
+            </div>
+
+            <div class="readout-group">
+                <div class="readout">
+                    <span>Élongation x(t)</span>
+                    <strong id="posDisplay">0.0 cm</strong>
+                </div>
+                <div class="readout">
+                    <span>Amplitude Xₘ</span>
+                    <strong id="ampDisplay">0.0 cm</strong>
+                </div>
+                <div class="readout">
+                    <span>Masse m</span>
+                    <strong id="massReadout">0.40 kg</strong>
+                </div>
+                <div class="readout">
+                    <span>Raideur k</span>
+                    <strong id="kReadout">10 N/m</strong>
+                </div>
+            </div>
+        </div>
+
+        <canvas id="simCanvas" width="1080" height="270"></canvas>
+
+        <div class="controls-grid">
+            <div class="control-item">
+                <label for="massSlider">
+                    <span>Masse du mobile (m) :</span>
+                    <span id="massVal">0.40 kg</span>
+                </label>
+                <input type="range" id="massSlider" min="0.10" max="1.00" step="0.05" value="0.40">
+            </div>
+
+            <div class="control-item">
+                <label for="kSlider">
+                    <span>Raideur du ressort (k) :</span>
+                    <span id="kVal">10 N/m</span>
+                </label>
+                <input type="range" id="kSlider" min="5" max="40" step="1" value="10">
+            </div>
+
+            <div class="btn-group">
+                <button class="btn-primary" id="pauseBtn">Pause / Reprendre</button>
+                <button class="btn-secondary" id="resetChronoBtn">RàZ Chrono</button>
+                <button class="btn-danger" id="resetAllBtn">Arrêter (x = 0)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Tableaux de mesures -->
+    <div class="tpcard">
+        <h2>
+            <span>2. Tableaux de mesures (Durée de 10 oscillations)</span>
+            <button class="btn-secondary btn-sm" id="clearTablesBtn">Effacer les tableaux</button>
+        </h2>
+
+        <div class="tables-grid">
+            <!-- Tableau 1 : Influence de Xm -->
+            <div class="table-box">
+                <h3>Tableau 1 : Influence de l'amplitude X<sub>m</sub></h3>
+                <div class="table-fixed-params">Paramètres fixés : m = 0,40 kg &nbsp;|&nbsp; k = 10 N/m</div>
+                <table id="tableXm">
+                    <thead>
+                        <tr>
+                            <th>X<sub>m</sub> (cm)</th>
+                            <th>Δt = 10·T₀ (s)</th>
+                            <th>T₀ = Δt/10 (s)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="param-col">5 cm</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                        <tr>
+                            <td class="param-col">10 cm</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                        <tr>
+                            <td class="param-col">15 cm</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                        <tr>
+                            <td class="param-col">20 cm</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <input type="text" class="conclusion-input" placeholder="Conclusion sur l'influence de Xm (isochronisme)...">
+            </div>
+
+            <!-- Tableau 2 : Influence de k -->
+            <div class="table-box">
+                <h3>Tableau 2 : Influence de la raideur k</h3>
+                <div class="table-fixed-params">Paramètres fixés : m = 0,40 kg &nbsp;|&nbsp; X<sub>m</sub> = 10 cm</div>
+                <table id="tableK">
+                    <thead>
+                        <tr>
+                            <th>k (N/m)</th>
+                            <th>Δt = 10·T₀ (s)</th>
+                            <th>T₀ = Δt/10 (s)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="param-col">10</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                        <tr>
+                            <td class="param-col">20</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                        <tr>
+                            <td class="param-col">30</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                        <tr>
+                            <td class="param-col">40</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <input type="text" class="conclusion-input" placeholder="Conclusion : comment varie T₀ lorsque k augmente ?">
+            </div>
+
+            <!-- Tableau 3 : Influence de m (pour k = 10 N/m) -->
+            <div class="table-box">
+                <h3>Tableau 3 : Influence de la masse m</h3>
+                <div class="table-fixed-params">Paramètres fixés : k = 10 N/m &nbsp;|&nbsp; X<sub>m</sub> = 10 cm</div>
+                <table id="tableM">
+                    <thead>
+                        <tr>
+                            <th>m (kg)</th>
+                            <th>Δt = 10·T₀ (s)</th>
+                            <th>T₀ (s)</th>
+                            <th>T₀² (s²)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-m="0.20">
+                            <td class="param-col">0,20</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                        <tr data-m="0.40">
+                            <td class="param-col">0,40</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                        <tr data-m="0.60">
+                            <td class="param-col">0,60</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                        <tr data-m="0.80">
+                            <td class="param-col">0,80</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                        <tr data-m="1.00">
+                            <td class="param-col">1,00</td>
+                            <td><input type="number" step="0.01" min="0" placeholder="s"></td>
+                            <td class="calc-cell">—</td>
+                            <td class="calc-cell">—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Exploitation graphique : Courbe T0² = f(m) pour k = 10 N/m -->
+    <div class="tpcard">
+        <h2>
+            <span>3. Exploitation : Tracé et analyse de T₀² = f(m) pour k = 10 N/m</span>
+            <label style="font-size: 0.85rem; font-weight: 600; color: var(--text-dark); display: flex; align-items: center; gap: 6px; cursor: pointer;">
+                <input type="checkbox" id="showFitLine" checked>
+                <span>Afficher la droite moyenne (modélisation linéaire)</span>
+            </label>
+        </h2>
+
+        <div class="exploitation-grid">
+            <div>
+                <canvas id="graphT02Canvas" width="640" height="340"></canvas>
+            </div>
+
+            <div class="analysis-panel">
+                <div class="analysis-step">
+                    <strong>a) Allure de la courbe T₀² = f(m) :</strong>
+                    <p>Les points expérimentaux issus du Tableau 3 s'alignent sur une <strong>droite passant par l'origine</strong> d'équation :</p>
+                    <p style="text-align: center; font-weight: bold; margin-top: 4px;">T₀² = a · m</p>
+                </div>
+
+                <div class="analysis-step">
+                    <strong>b) Coefficient directeur expérimental (pente a) :</strong>
+                    <div style="margin-top: 6px;">
+                        a<sub>exp</sub> = Δ(T₀²) / Δm =
+                        <input type="number" id="userSlopeInput" class="inline-input" step="0.01" placeholder="s²/kg"> s²/kg
+                    </div>
+                    <div id="slopeFeedback" class="result-badge badge-info">
+                        Remplissez le Tableau 3 pour calculer la pente.
+                    </div>
+                </div>
+
+                <div class="analysis-step">
+                    <strong>c) Déduction de l'expression de T₀ :</strong>
+                    <p>Pour k = 10 N/m, le rapport <strong>4π² / k</strong> vaut :</p>
+                    <p style="margin: 4px 0; font-family: monospace; font-size: 0.92rem;">4π² / 10 ≈ 3,95 s²/kg</p>
+                    <p>On vérifie que <strong>a ≈ 4π² / k</strong>, d'où :</p>
+                    <p style="text-align: center; font-weight: bold; font-size: 1.05rem; color: var(--primary); margin-top: 6px;">
+                        T₀² = (4π² / k) · m &nbsp;⟹&nbsp; T₀ = 2π · √(m / k)
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
 </section>
 <section id="theory" class="panel theory" hidden aria-label="Aperçu théorique">
   <h2>Aperçu théorique</h2>
@@ -603,6 +1091,7 @@ function show(name) {
   document.querySelectorAll('.view').forEach(v => v.hidden = v.id !== 'v-' + name);
   document.querySelectorAll('#nav button').forEach(b => b.setAttribute('aria-current', b.dataset.view === name ? 'page' : 'false'));
   theory.hidden = true; syncTheory();
+  if (name === 'tp' && typeof TP !== 'undefined') TP.resume();
   window.scrollTo(0, 0);
 }
 document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => show(b.dataset.view)));
@@ -1347,6 +1836,603 @@ const gCmpImg = () => composeImage('Comparaison de courbes — ' + GQ[$('#gCq').
 $('#gCmpSave').onclick = () => saveImage(gCmpImg(), 'comparaison_oscillations_forcees.png');
 $('#gCmpPrint').onclick = () => printImage(gCmpImg(), 'Comparaison de courbes');
 
+/* =====================================================================
+   TP : vérification expérimentale de T0
+   ===================================================================== */
+const TP = (() => {
+    // --- ÉLÉMENTS DOM ---
+    const simCanvas = document.getElementById('simCanvas');
+    const ctx = simCanvas.getContext('2d');
+    const graphT02Canvas = document.getElementById('graphT02Canvas');
+    const gCtx = graphT02Canvas.getContext('2d');
+
+    const chronoDisplay = document.getElementById('chronoDisplay');
+    const oscCountDisplay = document.getElementById('oscCountDisplay');
+    const posDisplay = document.getElementById('posDisplay');
+    const ampDisplay = document.getElementById('ampDisplay');
+    const massReadout = document.getElementById('massReadout');
+    const kReadout = document.getElementById('kReadout');
+
+    const massSlider = document.getElementById('massSlider');
+    const kSlider = document.getElementById('kSlider');
+    const massVal = document.getElementById('massVal');
+    const kVal = document.getElementById('kVal');
+
+    const pauseBtn = document.getElementById('pauseBtn');
+    const resetChronoBtn = document.getElementById('resetChronoBtn');
+    const resetAllBtn = document.getElementById('resetAllBtn');
+    const clearTablesBtn = document.getElementById('clearTablesBtn');
+    const showFitLine = document.getElementById('showFitLine');
+
+    // --- PARAMÈTRES PHYSIQUES ---
+    let m = parseFloat(massSlider.value);
+    let k = parseFloat(kSlider.value);
+    let x = 0;          // position en m
+    let v = 0;          // vitesse en m/s
+    let Xm = 0;         // amplitude initiale en m
+    let x0Sign = 1;     // signe du lâcher (+1 ou -1)
+    let t = 0;          // temps chrono en s
+    let oscCount = 0;   // compteur d'oscillations complètes
+    let prevDiffSign = 0;
+
+    let isOscillating = false;
+    let isPaused = false;
+    let isDragging = false;
+
+    // --- GÉOMÉTRIE DU BANC ---
+    const wallX = 80;
+    const trackStartX = 80;
+    const trackEndX = 1020;
+    const eqX = 550;
+    const pxPerCm = 19;
+    const maxCm = 20;
+    const trackY = 165;
+    const blockWidth = 74;
+    const blockHeight = 46;
+
+    function updateParameters() {
+        m = parseFloat(massSlider.value);
+        k = parseFloat(kSlider.value);
+        massVal.textContent = m.toFixed(2) + ' kg';
+        kVal.textContent = k.toFixed(0) + ' N/m';
+        massReadout.textContent = m.toFixed(2) + ' kg';
+        kReadout.textContent = k.toFixed(0) + ' N/m';
+    }
+
+    function xToCanvas(xMeters) {
+        return eqX + (xMeters * 100) * pxPerCm;
+    }
+
+    function canvasToX(canvasX) {
+        let xCm = (canvasX - eqX) / pxPerCm;
+        if (xCm > maxCm) xCm = maxCm;
+        if (xCm < -maxCm) xCm = -maxCm;
+        return xCm / 100;
+    }
+
+    // --- INTERACTION CLIQUER / GLISSER ---
+    function getPointerPos(evt) {
+        const rect = simCanvas.getBoundingClientRect();
+        const scaleX = simCanvas.width / rect.width;
+        const scaleY = simCanvas.height / rect.height;
+        const clientX = evt.touches ? evt.touches[0].clientX : evt.clientX;
+        const clientY = evt.touches ? evt.touches[0].clientY : evt.clientY;
+        return {
+            x: (clientX - rect.left) * scaleX,
+            y: (clientY - rect.top) * scaleY
+        };
+    }
+
+    function onPointerDown(evt) {
+        const pos = getPointerPos(evt);
+        const blockCenterX = xToCanvas(x);
+        const blockTopY = trackY - blockHeight - 4;
+
+        if (
+            pos.x >= blockCenterX - blockWidth / 2 - 18 &&
+            pos.x <= blockCenterX + blockWidth / 2 + 18 &&
+            pos.y >= blockTopY - 18 &&
+            pos.y <= trackY + 15
+        ) {
+            isDragging = true;
+            isOscillating = false;
+            isPaused = false;
+            pauseBtn.textContent = 'Pause / Reprendre';
+            v = 0;
+            t = 0;
+            oscCount = 0;
+            chronoDisplay.textContent = '0.00 s';
+            oscCountDisplay.textContent = '0';
+            evt.preventDefault();
+        }
+    }
+
+    function onPointerMove(evt) {
+        if (!isDragging) return;
+        const pos = getPointerPos(evt);
+        // Aimantation douce sur les graduations entières en cm pour faciliter les réglages exacts (5, 10, 15, 20 cm)
+        let rawX = canvasToX(pos.x);
+        let cm = rawX * 100;
+        if (Math.abs(cm - Math.round(cm)) < 0.18) {
+            cm = Math.round(cm);
+        }
+        x = cm / 100;
+        Xm = Math.abs(x);
+        ampDisplay.textContent = (Xm * 100).toFixed(1) + ' cm';
+        evt.preventDefault();
+    }
+
+    function onPointerUp() {
+        if (!isDragging) return;
+        isDragging = false;
+        Xm = Math.abs(x);
+        if (Xm >= 0.005) {
+            v = 0;
+            t = 0;
+            oscCount = 0;
+            x0Sign = Math.sign(x);
+            prevDiffSign = 0;
+            isOscillating = true;
+            isPaused = false;
+            pauseBtn.textContent = 'Pause';
+            ampDisplay.textContent = (Xm * 100).toFixed(1) + ' cm';
+        } else {
+            x = 0;
+            Xm = 0;
+            isOscillating = false;
+            ampDisplay.textContent = '0.0 cm';
+        }
+    }
+
+    simCanvas.addEventListener('mousedown', onPointerDown);
+    window.addEventListener('mousemove', onPointerMove);
+    window.addEventListener('mouseup', onPointerUp);
+    simCanvas.addEventListener('touchstart', onPointerDown, { passive: false });
+    window.addEventListener('touchmove', onPointerMove, { passive: false });
+    window.addEventListener('touchend', onPointerUp);
+
+    massSlider.addEventListener('input', updateParameters);
+    kSlider.addEventListener('input', updateParameters);
+
+    pauseBtn.addEventListener('click', () => {
+        if (!isOscillating) return;
+        isPaused = !isPaused;
+        pauseBtn.textContent = isPaused ? 'Reprendre' : 'Pause';
+    });
+
+    resetChronoBtn.addEventListener('click', () => {
+        t = 0;
+        oscCount = 0;
+        chronoDisplay.textContent = '0.00 s';
+        oscCountDisplay.textContent = '0';
+    });
+
+    resetAllBtn.addEventListener('click', () => {
+        isDragging = false;
+        isOscillating = false;
+        isPaused = false;
+        x = 0;
+        v = 0;
+        Xm = 0;
+        t = 0;
+        oscCount = 0;
+        chronoDisplay.textContent = '0.00 s';
+        oscCountDisplay.textContent = '0';
+        ampDisplay.textContent = '0.0 cm';
+        pauseBtn.textContent = 'Pause / Reprendre';
+    });
+
+    clearTablesBtn.addEventListener('click', () => {
+        document.querySelectorAll('table input[type="number"]').forEach(inp => inp.value = '');
+        document.getElementById('userSlopeInput').value = '';
+        recalcTables();
+    });
+
+    // --- DESSIN DU BANC À COUSSIN D'AIR ---
+    function drawSpring(startX, endX, y, coils, radius) {
+        const length = endX - startX;
+        const lead = 14;
+        ctx.save();
+        ctx.strokeStyle = '#475569';
+        ctx.lineWidth = 3;
+        ctx.lineJoin = 'round';
+        ctx.lineCap = 'round';
+
+        ctx.beginPath();
+        ctx.moveTo(startX, y);
+        ctx.lineTo(startX + lead, y);
+
+        const activeLen = Math.max(10, length - 2 * lead);
+        const step = activeLen / coils;
+
+        for (let i = 0; i < coils; i++) {
+            const x1 = startX + lead + i * step + step * 0.25;
+            const x2 = startX + lead + i * step + step * 0.75;
+            const x3 = startX + lead + (i + 1) * step;
+            ctx.lineTo(x1, y - radius);
+            ctx.lineTo(x2, y + radius);
+            ctx.lineTo(x3, y);
+        }
+
+        ctx.lineTo(endX, y);
+        ctx.stroke();
+        ctx.restore();
+    }
+
+    function drawScene(timeNow) {
+        ctx.clearRect(0, 0, simCanvas.width, simCanvas.height);
+
+        // Support fixe à gauche
+        ctx.fillStyle = '#334155';
+        ctx.fillRect(wallX - 24, trackY - 85, 24, 110);
+        ctx.strokeStyle = '#94a3b8';
+        ctx.lineWidth = 2;
+        for (let hy = trackY - 78; hy < trackY + 20; hy += 12) {
+            ctx.beginPath();
+            ctx.moveTo(wallX - 24, hy);
+            ctx.lineTo(wallX - 10, hy - 10);
+            ctx.stroke();
+        }
+
+        // Rail du banc à coussin d'air
+        const railHeight = 24;
+        const railGrad = ctx.createLinearGradient(0, trackY, 0, trackY + railHeight);
+        railGrad.addColorStop(0, '#cbd5e1');
+        railGrad.addColorStop(0.5, '#94a3b8');
+        railGrad.addColorStop(1, '#64748b');
+        ctx.fillStyle = railGrad;
+        ctx.fillRect(trackStartX, trackY, trackEndX - trackStartX, railHeight);
+        ctx.strokeStyle = '#475569';
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(trackStartX, trackY, trackEndX - trackStartX, railHeight);
+
+        // Pieds du banc
+        ctx.fillStyle = '#1e293b';
+        ctx.fillRect(trackStartX + 40, trackY + railHeight, 30, 16);
+        ctx.fillRect(trackEndX - 70, trackY + railHeight, 30, 16);
+
+        // Buses d'air
+        for (let bx = trackStartX + 20; bx < trackEndX - 15; bx += 22) {
+            ctx.fillStyle = '#334155';
+            ctx.beginPath();
+            ctx.arc(bx, trackY + 5, 1.8, 0, Math.PI * 2);
+            ctx.fill();
+
+            const offset = ((timeNow / 150) + bx) % 6;
+            ctx.strokeStyle = 'rgba(56, 189, 248, 0.55)';
+            ctx.lineWidth = 1.2;
+            ctx.beginPath();
+            ctx.moveTo(bx, trackY);
+            ctx.lineTo(bx, trackY - 3 - offset * 0.5);
+            ctx.stroke();
+        }
+
+        // Règle horizontale graduée
+        const rulerY = trackY + railHeight + 22;
+        ctx.fillStyle = '#fef9c3';
+        ctx.strokeStyle = '#ca8a04';
+        ctx.lineWidth = 1;
+        ctx.fillRect(eqX - maxCm * pxPerCm - 20, rulerY, (maxCm * 2 * pxPerCm) + 40, 32);
+        ctx.strokeRect(eqX - maxCm * pxPerCm - 20, rulerY, (maxCm * 2 * pxPerCm) + 40, 32);
+
+        ctx.fillStyle = '#1e293b';
+        ctx.strokeStyle = '#1e293b';
+        ctx.textAlign = 'center';
+        ctx.font = '11px sans-serif';
+
+        for (let cm = -maxCm; cm <= maxCm; cm++) {
+            const gx = eqX + cm * pxPerCm;
+            const isMajor = cm % 5 === 0;
+            const tickH = isMajor ? 12 : 6;
+            ctx.lineWidth = isMajor ? 1.5 : 1;
+
+            ctx.beginPath();
+            ctx.moveTo(gx, rulerY);
+            ctx.lineTo(gx, rulerY + tickH);
+            ctx.stroke();
+
+            if (isMajor) {
+                ctx.fillText(cm === 0 ? '0' : (cm > 0 ? '+' + cm : cm), gx, rulerY + 24);
+            }
+        }
+        ctx.font = 'bold 11px sans-serif';
+        ctx.fillText('x (cm)', eqX + maxCm * pxPerCm + 38, rulerY + 20);
+
+        // Ligne verticale position d'équilibre x = 0
+        ctx.save();
+        ctx.setLineDash([5, 5]);
+        ctx.strokeStyle = '#dc2626';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(eqX, 28);
+        ctx.lineTo(eqX, rulerY);
+        ctx.stroke();
+        ctx.fillStyle = '#dc2626';
+        ctx.font = 'bold 12px sans-serif';
+        ctx.fillText("Position d'équilibre (x = 0)", eqX, 20);
+        ctx.restore();
+
+        // Ressort et Mobile
+        const blockCenterX = xToCanvas(x);
+        const blockLeftX = blockCenterX - blockWidth / 2;
+        const blockBottomY = trackY - 4;
+        const blockTopY = blockBottomY - blockHeight;
+
+        drawSpring(wallX, blockLeftX, blockTopY + blockHeight / 2, 16, 14);
+
+        ctx.save();
+        ctx.shadowColor = 'rgba(0,0,0,0.18)';
+        ctx.shadowBlur = 6;
+        ctx.shadowOffsetY = 3;
+        const blockGrad = ctx.createLinearGradient(0, blockTopY, 0, blockBottomY);
+        blockGrad.addColorStop(0, isDragging ? '#3b82f6' : '#2563eb');
+        blockGrad.addColorStop(1, '#1d4ed8');
+        ctx.fillStyle = blockGrad;
+        ctx.beginPath();
+        ctx.roundRect(blockLeftX, blockTopY, blockWidth, blockHeight, 6);
+        ctx.fill();
+        ctx.restore();
+
+        ctx.strokeStyle = '#1e3a8a';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(blockLeftX, blockTopY, blockWidth, blockHeight);
+
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 13px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('m', blockCenterX, blockTopY + 27);
+
+        // Index rouge pointant sur la règle
+        ctx.strokeStyle = '#dc2626';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(blockCenterX, blockBottomY);
+        ctx.lineTo(blockCenterX, rulerY);
+        ctx.stroke();
+
+        ctx.fillStyle = '#dc2626';
+        ctx.beginPath();
+        ctx.moveTo(blockCenterX, rulerY);
+        ctx.lineTo(blockCenterX - 5, rulerY - 7);
+        ctx.lineTo(blockCenterX + 5, rulerY - 7);
+        ctx.closePath();
+        ctx.fill();
+    }
+
+    // --- CALCULS DANS LES TABLEAUX & GRAPHIQUE T0² = f(m) ---
+    let dataPointsT02 = [];
+    let calculatedSlope = null;
+
+    function recalcTables() {
+        // Tableaux 1 et 2 (3 colonnes : Paramètre, Δt, T0)
+        ['tableXm', 'tableK'].forEach(tableId => {
+            const rows = document.querySelectorAll(`#${tableId} tbody tr`);
+            rows.forEach(row => {
+                const input = row.querySelector('input');
+                const t0Cell = row.cells[2];
+                const dtVal = parseFloat(input.value);
+                if (!isNaN(dtVal) && dtVal > 0) {
+                    const t0 = dtVal / 10;
+                    t0Cell.textContent = t0.toFixed(3);
+                } else {
+                    t0Cell.textContent = '—';
+                }
+            });
+        });
+
+        // Tableau 3 (4 colonnes : m, Δt, T0, T0²)
+        dataPointsT02 = [];
+        const rowsM = document.querySelectorAll('#tableM tbody tr');
+        rowsM.forEach(row => {
+            const mVal = parseFloat(row.getAttribute('data-m'));
+            const input = row.querySelector('input');
+            const t0Cell = row.cells[2];
+            const t02Cell = row.cells[3];
+            const dtVal = parseFloat(input.value);
+
+            if (!isNaN(dtVal) && dtVal > 0) {
+                const t0 = dtVal / 10;
+                const t02 = t0 * t0;
+                t0Cell.textContent = t0.toFixed(3);
+                t02Cell.textContent = t02.toFixed(3);
+                dataPointsT02.push({ m: mVal, t02: t02 });
+            } else {
+                t0Cell.textContent = '—';
+                t02Cell.textContent = '—';
+            }
+        });
+
+        drawT02Graph();
+        checkSlope();
+    }
+
+    function drawT02Graph() {
+        const w = graphT02Canvas.width;
+        const h = graphT02Canvas.height;
+        const padLeft = 62;
+        const padRight = 28;
+        const padTop = 24;
+        const padBottom = 45;
+        const plotW = w - padLeft - padRight;
+        const plotH = h - padTop - padBottom;
+
+        gCtx.clearRect(0, 0, w, h);
+
+        // Échelles fixes adaptées à m ∈ [0 ; 1,1 kg] et T0² ∈ [0 ; 4,5 s²]
+        const maxM = 1.1;
+        const maxT02 = 4.5;
+
+        // Grille
+        gCtx.strokeStyle = '#e2e8f0';
+        gCtx.lineWidth = 1;
+        gCtx.font = '11px sans-serif';
+        gCtx.fillStyle = '#475569';
+
+        // Graduations verticales (T0²)
+        gCtx.textAlign = 'right';
+        for (let yv = 0; yv <= maxT02; yv += 0.5) {
+            const py = padTop + plotH - (yv / maxT02) * plotH;
+            gCtx.beginPath();
+            gCtx.moveTo(padLeft, py);
+            gCtx.lineTo(w - padRight, py);
+            gCtx.stroke();
+            gCtx.fillText(yv.toFixed(1), padLeft - 8, py + 4);
+        }
+
+        // Graduations horizontales (m)
+        gCtx.textAlign = 'center';
+        for (let xv = 0; xv <= 1.05; xv += 0.2) {
+            const px = padLeft + (xv / maxM) * plotW;
+            gCtx.beginPath();
+            gCtx.moveTo(px, padTop);
+            gCtx.lineTo(px, padTop + plotH);
+            gCtx.stroke();
+            gCtx.fillText(xv.toFixed(1), px, padTop + plotH + 18);
+        }
+
+        // Axes principaux
+        gCtx.strokeStyle = '#1e293b';
+        gCtx.lineWidth = 1.8;
+        gCtx.beginPath();
+        gCtx.moveTo(padLeft, padTop);
+        gCtx.lineTo(padLeft, padTop + plotH);
+        gCtx.lineTo(w - padRight, padTop + plotH);
+        gCtx.stroke();
+
+        // Titres des axes
+        gCtx.fillStyle = '#1e293b';
+        gCtx.font = 'bold 12px sans-serif';
+        gCtx.fillText('Masse m (kg)', padLeft + plotW / 2, h - 8);
+
+        gCtx.save();
+        gCtx.translate(18, padTop + plotH / 2);
+        gCtx.rotate(-Math.PI / 2);
+        gCtx.fillText('T₀² (s²)', 0, 0);
+        gCtx.restore();
+
+        // Droite de régression linéaire passant par l'origine : T0² = a * m
+        calculatedSlope = null;
+        if (dataPointsT02.length >= 1) {
+            let sumXY = 0;
+            let sumX2 = 0;
+            dataPointsT02.forEach(pt => {
+                sumXY += pt.m * pt.t02;
+                sumX2 += pt.m * pt.m;
+            });
+            calculatedSlope = sumXY / sumX2;
+
+            if (showFitLine.checked) {
+                gCtx.save();
+                gCtx.strokeStyle = '#dc2626';
+                gCtx.lineWidth = 2;
+                gCtx.setLineDash([6, 4]);
+                gCtx.beginPath();
+                gCtx.moveTo(padLeft, padTop + plotH);
+                const endM = maxM;
+                const endYVal = calculatedSlope * endM;
+                const endPx = padLeft + (endM / maxM) * plotW;
+                const endPy = padTop + plotH - (endYVal / maxT02) * plotH;
+                gCtx.lineTo(endPx, endPy);
+                gCtx.stroke();
+                gCtx.restore();
+
+                // Affichage équation sur le graphique
+                gCtx.fillStyle = '#dc2626';
+                gCtx.font = 'bold 12px sans-serif';
+                gCtx.textAlign = 'left';
+                gCtx.fillText(`Droite moyenne : T₀² = ${calculatedSlope.toFixed(2)} · m`, padLeft + 16, padTop + 20);
+            }
+        }
+
+        // Tracé des points expérimentaux (croix bleues)
+        dataPointsT02.forEach(pt => {
+            const px = padLeft + (pt.m / maxM) * plotW;
+            const py = padTop + plotH - (pt.t02 / maxT02) * plotH;
+
+            gCtx.strokeStyle = '#2563eb';
+            gCtx.lineWidth = 2.5;
+            const s = 5;
+            gCtx.beginPath();
+            gCtx.moveTo(px - s, py - s);
+            gCtx.lineTo(px + s, py + s);
+            gCtx.moveTo(px + s, py - s);
+            gCtx.lineTo(px - s, py + s);
+            gCtx.stroke();
+        });
+    }
+
+    function checkSlope() {
+        const badge = document.getElementById('slopeFeedback');
+        const userVal = parseFloat(document.getElementById('userSlopeInput').value);
+
+        if (calculatedSlope === null) {
+            badge.className = 'result-badge badge-info';
+            badge.textContent = 'Remplissez le Tableau 3 pour tracer la droite.';
+            return;
+        }
+
+        if (isNaN(userVal)) {
+            badge.className = 'result-badge badge-info';
+            badge.textContent = `Pente déduite des mesures : a ≈ ${calculatedSlope.toFixed(2)} s²/kg`;
+            return;
+        }
+
+        const relErr = Math.abs(userVal - 3.948) / 3.948;
+        if (relErr < 0.08) {
+            badge.className = 'result-badge badge-ok';
+            badge.textContent = `✓ Validé ! a = ${userVal.toFixed(2)} s²/kg ≈ 4π²/k (3,95 s²/kg)`;
+        } else {
+            badge.className = 'result-badge badge-info';
+            badge.textContent = `Valeur saisie : ${userVal.toFixed(2)} s²/kg (attendu ≈ 3,95 s²/kg)`;
+        }
+    }
+
+    // --- BOUCLE D'ANIMATION ---
+    let lastTimestamp = null;
+    function tpResume() { lastTimestamp = null; }
+
+    function tpFrame(timestamp) {
+        if (!lastTimestamp) lastTimestamp = timestamp;
+        const dtFrame = Math.min((timestamp - lastTimestamp) / 1000, 0.05);
+        lastTimestamp = timestamp;
+
+        if (isOscillating && !isPaused && !isDragging) {
+            const subSteps = 20;
+            const dt = dtFrame / subSteps;
+            const omega2 = k / m;
+
+            for (let i = 0; i < subSteps; i++) {
+                const a1 = -omega2 * x;
+                x += v * dt + 0.5 * a1 * dt * dt;
+                const a2 = -omega2 * x;
+                v += 0.5 * (a1 + a2) * dt;
+                t += dt;
+            }
+
+            // Comptage précis des oscillations complètes (retour à l'élongation initiale Xm)
+            const omega0 = Math.sqrt(k / m);
+            const T0 = (2 * Math.PI) / omega0;
+            oscCount = Math.floor((t + 0.02) / T0);
+
+            chronoDisplay.textContent = t.toFixed(2) + ' s';
+            oscCountDisplay.textContent = oscCount;
+        }
+
+        posDisplay.textContent = (x * 100).toFixed(1) + ' cm';
+
+        drawScene(timestamp);
+    }
+
+    // Initialisation
+    updateParameters();
+    drawT02Graph();
+
+    document.querySelectorAll('#tableXm input, #tableK input, #tableM input').forEach(i => i.addEventListener('input', recalcTables));
+    showFitLine.addEventListener('change', drawT02Graph);
+    document.getElementById('userSlopeInput').addEventListener('input', checkSlope);
+    return { frame: tpFrame, resume: tpResume };
+})();
+
 /* ---------- boucle principale ---------- */
 let last = performance.now();
 function loop(now) {
@@ -1354,6 +2440,7 @@ function loop(now) {
   if (cur === 'home') heroFrame(now);
   else if (cur === 'free') { freeStep(dt); freeDraw(); }
   else if (cur === 'forced') { forcedStep(dt); forcedDraw(); }
+  else if (cur === 'tp') TP.frame(now);
   theoryLive();
   requestAnimationFrame(loop);
 }
